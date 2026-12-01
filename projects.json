@@ -1,0 +1,238 @@
+[
+  {
+    "name": "OpenCut",
+    "repo": "OpenCut-app/OpenCut",
+    "stars": 99708,
+    "license": "MIT",
+    "note": "Main repository is being rewritten. See opencut-app/opencut-classic for the previous browser editor. Main is excluded from ranked results.",
+    "s": [
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "pushed": "2026-09-24",
+    "uses": []
+  },
+  {
+    "name": "Kdenlive",
+    "repo": "KDE/kdenlive",
+    "stars": 6239,
+    "license": "GPL-3.0",
+    "note": "A desktop multitrack editor with proxy editing, effects and subtitle tools.",
+    "s": [
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    "pushed": "2026-12-01",
+    "uses": [
+      "vlog",
+      "talk"
+    ]
+  },
+  {
+    "name": "Shotcut",
+    "repo": "mltframework/shotcut",
+    "stars": 15849,
+    "license": "GPL-3.0",
+    "note": "A desktop timeline editor with filters, keyframes and audio mixing.",
+    "s": [
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    "pushed": "2026-12-01",
+    "uses": [
+      "vlog",
+      "talk"
+    ]
+  },
+  {
+    "name": "OpenShot",
+    "repo": "OpenShot/openshot-qt",
+    "stars": 6863,
+    "license": "NOASSERTION",
+    "note": "A desktop timeline for layered clips, transitions and keyframe animation.",
+    "s": [
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    "pushed": "2026-11-29",
+    "uses": [
+      "vlog"
+    ]
+  },
+  {
+    "name": "LosslessCut",
+    "repo": "mifi/lossless-cut",
+    "stars": 46588,
+    "license": "GPL-2.0",
+    "note": "Mark and export segments without re-encoding supported streams.",
+    "s": [
+      1,
+      0,
+      0,
+      2,
+      1
+    ],
+    "pushed": "2026-11-25",
+    "uses": [
+      "trim"
+    ]
+  },
+  {
+    "name": "Auto-Editor",
+    "repo": "WyattBlue/auto-editor",
+    "stars": 6248,
+    "license": "Unlicense",
+    "note": "Cut material using audio or motion rules and export an editable timeline.",
+    "s": [
+      1,
+      1,
+      2,
+      1,
+      2
+    ],
+    "pushed": "2026-11-30",
+    "uses": [
+      "talk",
+      "batch"
+    ]
+  },
+  {
+    "name": "FFmpeg",
+    "repo": "FFmpeg/FFmpeg",
+    "stars": 68619,
+    "license": "NOASSERTION",
+    "note": "Script trimming, stream copy, filters, audio mixing and delivery formats.",
+    "s": [
+      0,
+      2,
+      1,
+      2,
+      2
+    ],
+    "pushed": "2026-12-01",
+    "uses": [
+      "batch",
+      "trim"
+    ]
+  },
+  {
+    "name": "MoviePy",
+    "repo": "Zulko/moviepy",
+    "stars": 15246,
+    "license": "MIT",
+    "note": "Assemble clips, text and sound using a Python editing API.",
+    "s": [
+      0,
+      2,
+      1,
+      0,
+      2
+    ],
+    "pushed": "2026-08-26",
+    "uses": [
+      "batch"
+    ]
+  },
+  {
+    "name": "Remotion",
+    "repo": "remotion-dev/remotion",
+    "stars": 76988,
+    "license": "NOASSERTION",
+    "note": "Render parameterized React compositions to video. Check its company license.",
+    "s": [
+      0,
+      1,
+      1,
+      0,
+      2
+    ],
+    "pushed": "2026-12-01",
+    "uses": [
+      "batch"
+    ]
+  },
+  {
+    "name": "PySceneDetect",
+    "repo": "Breakthrough/PySceneDetect",
+    "stars": 5715,
+    "license": "BSD-3-Clause",
+    "note": "Detect shot boundaries and export scene lists for a later edit.",
+    "s": [
+      0,
+      0,
+      2,
+      1,
+      2
+    ],
+    "pushed": "2026-12-01",
+    "uses": [
+      "batch"
+    ]
+  },
+  {
+    "name": "AutoClip",
+    "repo": "zhouxiaoka/autoclip",
+    "stars": 19976,
+    "license": "MIT",
+    "note": "Turn long recordings into captioned short clips with automated selection.",
+    "s": [
+      1,
+      1,
+      2,
+      0,
+      1
+    ],
+    "pushed": "2026-12-01",
+    "uses": [
+      "shorts"
+    ]
+  },
+  {
+    "name": "PeakCut",
+    "repo": "haziqahmedqasmi/PeakCut",
+    "stars": 2110,
+    "license": "MIT",
+    "note": "Self-host a workflow for finding and captioning vertical clips from long footage.",
+    "s": [
+      1,
+      1,
+      2,
+      0,
+      1
+    ],
+    "pushed": "2026-11-30",
+    "uses": [
+      "shorts"
+    ]
+  },
+  {
+    "name": "OpenTimelineIO",
+    "repo": "AcademySoftwareFoundation/OpenTimelineIO",
+    "stars": 2131,
+    "license": "Apache-2.0",
+    "note": "Exchange editorial cuts between tools using timeline adapters.",
+    "s": [
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "pushed": "2026-11-27",
+    "uses": [
+      "exchange"
+    ]
+  }
+]
